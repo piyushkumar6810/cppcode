@@ -1,6 +1,6 @@
 #include <bits/stdc++.h>
 
-
+//clean codes
 int main(){
     std::ios::sync_with_stdio(false);
     std::cin.tie(NULL);
